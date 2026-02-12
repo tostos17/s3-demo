@@ -1,0 +1,8 @@
+
+cloud:
+  aws:
+    region: eu-north-1
+
+aws:
+  bucket:
+    name: s3-tostos
